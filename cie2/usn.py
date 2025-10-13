@@ -1,0 +1,11 @@
+student_name = input("enter your name")
+age = input("enter your age")
+usn = input("enter your usn")
+dob = input("enter your dob")
+address = input("enter your address")
+
+print (f"student name :{student_name}")
+print (f"student age :{age}")
+print (f"student usn :{usn}")
+print (f"student dob :{dob}")
+print (f"student address :{address}")
